@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: equipment-logistics
+  datasource:
+    url: jdbc:postgresql://localhost:5432/logistics_db
+    username: logistics_user
+    password: logistics_password
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
