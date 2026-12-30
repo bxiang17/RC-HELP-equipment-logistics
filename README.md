@@ -1,4 +1,4 @@
-# Red Cross Volunteer Equipment Loan & Inventory Logistics System
+# Red Cross Equipment Loan & Inventory Logistics System
 
 ## Project Roadmap
 
