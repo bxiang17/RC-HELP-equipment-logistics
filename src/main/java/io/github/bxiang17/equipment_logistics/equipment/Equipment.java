@@ -24,6 +24,10 @@ public class Equipment {
     @Column(nullable = false, length = 32)
     private EquipmentStatus status;
 
+    @Version
+    @Column(nullable = false)
+    private Long version;
+
     @Column(name = "created_at", nullable = false, updatable = false)
     private Instant createdAt;
 
@@ -64,4 +68,5 @@ public class Equipment {
     public void setName(String name) { this.name = name; }
     public void setCategory(String category) { this.category = category; }
     public void setStatus(EquipmentStatus status) { this.status = status; }
+    public Long getVersion() { return version; }
 }
